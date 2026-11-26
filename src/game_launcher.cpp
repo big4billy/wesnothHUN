@@ -254,9 +254,7 @@ game_launcher::game_launcher(const commandline_options& cmdline_opts)
 	}
 
 	// disable sound in nosound mode, or when sound engine failed to initialize
-	if(no_sound || ((prefs::get().sound() || prefs::get().music_on() ||
-	                  prefs::get().turn_bell() || prefs::get().ui_sound_on()) &&
-	                 !sound::init_sound())) {
+	if(no_sound || !sound::init_sound()) {
 		prefs::get().set_sound(false);
 		prefs::get().set_music(false);
 		prefs::get().set_turn_bell(false);
@@ -298,12 +296,14 @@ bool game_launcher::init_video()
 	// Handle special commandline launch flags
 	if(cmdline_opts_.nogui
 		|| cmdline_opts_.screenshot
+		|| cmdline_opts_.list_wml_tests
 		|| cmdline_opts_.headless_unit_test
 		|| cmdline_opts_.render_image)
 	{
 		if(!(cmdline_opts_.multiplayer
 			|| cmdline_opts_.screenshot
 			|| cmdline_opts_.plugin_file
+			|| cmdline_opts_.list_wml_tests
 			|| cmdline_opts_.headless_unit_test
 			|| cmdline_opts_.render_image))
 		{
@@ -562,10 +562,10 @@ game_launcher::unit_test_result game_launcher::single_unit_test()
 
 #ifdef __cpp_aggregate_paren_init
 	load_data_.emplace(
-		savegame::save_index_class::default_saves_dir(), save.filename(), "", true, true, false);
+		savegame::save_index_class::default_saves_dir(), save.filename(), "", true, true);
 #else
 	load_data_ = savegame::load_game_metadata{
-		savegame::save_index_class::default_saves_dir(), save.filename(), "", true, true, false};
+		savegame::save_index_class::default_saves_dir(), save.filename(), "", true, true};
 #endif
 	load_data_->read_file();
 

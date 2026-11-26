@@ -370,6 +370,7 @@ static int process_command_args(commandline_options& cmdline_opts)
 			&& !cmdline_opts.render_image
 			&& !cmdline_opts.screenshot
 			&& !cmdline_opts.nogui
+			&& !cmdline_opts.list_wml_tests
 			&& !cmdline_opts.headless_unit_test
 			&& !cmdline_opts.validate_schema
 			&& !cmdline_opts.validate_wml
@@ -884,6 +885,16 @@ static int do_gameloop(commandline_options& cmdline_opts)
 		plugins.play_slice();
 		plugins.play_slice();
 
+		if(cmdline_opts.list_wml_tests) {
+			config_manager.load_game_config_for_create(false, true);
+			for(const config &sc : config_manager.game_config().child_range("test")) {
+				if(sc["is_unit_test"].to_bool(false)) {
+					std::cout << sc["id"] << std::endl;
+				}
+			}
+			return 0;
+		}
+
 		if(!cmdline_opts.unit_test.empty()) {
 			return static_cast<int>(game->unit_test());
 		}
@@ -992,18 +1003,26 @@ int main(int argc, char** argv)
 	assert(!args.empty());
 
 #ifdef _WIN32
+	// Different Windows builds of Pango/GLib have been observed to read this
+	// back via different mechanisms: the official mingw-w64 build only sees a
+	// value set via the real Win32 environment block (SetEnvironmentVariableA),
+	// while an MSVC/vcpkg build has only been confirmed to see a value set via
+	// the C run-time's own _putenv(). Since neither alone is known to work across
+	// both, set it both ways.
 	_putenv("PANGOCAIRO_BACKEND=fontconfig");
 	_putenv("FONTCONFIG_PATH=fonts");
+	SetEnvironmentVariableA("PANGOCAIRO_BACKEND", "fontconfig");
+	SetEnvironmentVariableA("FONTCONFIG_PATH", "fonts");
 #endif
 #ifdef __APPLE__
 	// Using setenv with overwrite disabled so we can override this in the
 	// original process environment for research/testing purposes.
-	setenv("PANGOCAIRO_BACKEND", "fontconfig", 0);
+	SDL_setenv_unsafe("PANGOCAIRO_BACKEND", "fontconfig", 0);
 #endif
 #ifdef __ANDROID__
-	setenv("PANGOCAIRO_BACKEND", "fontconfig", 0);
-	setenv("SDL_HINT_AUDIODRIVER", "android", 0);
-	setenv("SDL_HINT_ANDROID_TRAP_BACK_BUTTON", "1", 0);
+	SDL_setenv_unsafe("PANGOCAIRO_BACKEND", "fontconfig", 0);
+	SDL_setenv_unsafe("SDL_HINT_AUDIODRIVER", "android", 0);
+	SDL_setenv_unsafe("SDL_HINT_ANDROID_TRAP_BACK_BUTTON", "1", 0);
 #endif
 
 	try {

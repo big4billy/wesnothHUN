@@ -3,14 +3,14 @@
 #  Nils Kneuper <crazy-ivanovic@gmx.net>, 2005 - 2010.
 #  Rhonda D'Vine <rhonda@deb.at>, 2010.
 #  Aaron Winter <winter.aaron93@gmail.com>, 2018.
-# Severin Glöckner <severin.gloeckner@stud.htwk-leipzig.de>, 2022.
+#  Severin Glöckner <severin.gloeckner@stud.htwk-leipzig.de>, 2022, 2026
 #  Johannes Löhnert <loehnert.kde@gmx.de>, 2024, 2026
 msgid ""
 msgstr ""
 "Project-Id-Version: Battle for Wesnoth 1.14\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
-"POT-Creation-Date: 2026-08-03 03:45 UTC\n"
-"PO-Revision-Date: 2026-07-01 20:21+0200\n"
+"POT-Creation-Date: 2026-10-21 02:43 UTC\n"
+"PO-Revision-Date: 2026-11-04 03:10+0100\n"
 "Last-Translator: Johannes Löhnert <loehnert.kde@gmx.de>\n"
 "Language-Team: German <irc://irc.libera.chat/#wesnoth-de>\n"
 "Language: de_DE\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Lokalize 25.04.0\n"
 
 #. [campaign]: id=Eastern_Invasion
 #. [achievement_group]
@@ -654,7 +654,7 @@ msgstr "Bewegt irgendeine Einheit auf die Falltür außerhalb Eurer Burg (10,15)
 #: data/campaigns/Eastern_Invasion/scenarios/02_The_Escape_Tunnel.cfg:226
 #: data/campaigns/Eastern_Invasion/scenarios/02_The_Escape_Tunnel.cfg:508
 #: data/campaigns/Eastern_Invasion/scenarios/03_An_Unexpected_Appearance.cfg:169
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:174
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:175
 #: data/campaigns/Eastern_Invasion/scenarios/04b_Ill_Humors.cfg:301
 #: data/campaigns/Eastern_Invasion/scenarios/04b_Ill_Humors.cfg:563
 #: data/campaigns/Eastern_Invasion/scenarios/04c_Mal-Ravanals_Capital.cfg:430
@@ -1384,37 +1384,37 @@ msgid "Addogin"
 msgstr "Addogin"
 
 #. [objective]: condition=win
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:159
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:160
 msgid "Move any unit to the signpost in the northwest"
 msgstr "Bewegt irgendeine Einheit auf den Wegweiser im Nordwesten"
 
 #. [objective]: condition=win
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:164
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:165
 msgid "Kill Addogin (bonus reward)"
 msgstr "Tötet Addogin (Extrabelohnung)"
 
 #. [note]
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:183
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:184
 msgid ""
 "Control 10 villages or kill Addogin to force the mercenaries to retreat."
 msgstr ""
 "Erobert 10 Dörfer oder tötet Addogin, um die Söldner zum Rückzug zu bewegen."
 
 #. [message]: speaker=Vaelya
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:200
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:201
 msgid "Greetings, travelers! I hope you find our forest hospitable."
 msgstr ""
 "Seid gegrüßt, Reisende! Möget ihr in unserem Wald gastfreundlich aufgenommen "
 "werden."
 
 #. [message]: speaker=Gweddry
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:204
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:205
 msgid "Indeed, and you have my thanks for allowing us entry."
 msgstr ""
 "Das hoffen wir, und ich danke Euch sehr, dass Ihr uns den Zutritt gewährt."
 
 #. [message]: speaker=Vaelya
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:208
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:209
 msgid ""
 "What brings you to our lands? Long has it has been since men of Wesnoth "
 "presented themselves to us."
@@ -1423,7 +1423,7 @@ msgstr ""
 "letzten Mal, da wir der Männer Wesnoths ansichtig wurden."
 
 #. [message]: speaker=Gweddry
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:212
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:213
 msgid ""
 "I’m afraid Wesnoth has been invaded by fell undead, although I am glad to "
 "see they have not yet entered this forest. We have come here seeking refuge "
@@ -1436,7 +1436,7 @@ msgstr ""
 
 #. [message]: speaker=Vaelya
 #. followed by a delay and then the elves switching from allies to enemies
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:217
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:218
 msgid ""
 "I am sorry to hear of your misfortune. Our scouts had spotted undead in this "
 "area, but I am shocked to hear that they are attacking Wesnoth. And if they "
@@ -1447,7 +1447,7 @@ msgstr ""
 "Wesnoth angreifen. Nun, da Ihr sagt, dass sie euch verfolgen..."
 
 #. [message]: speaker=Vaelya
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:230
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:231
 msgid ""
 "My heart aches with the weight of this decision, but if you are being "
 "pursued by undead I am afraid I cannot allow you entry. You are welcome to "
@@ -1460,7 +1460,7 @@ msgstr ""
 "meines Volkes nicht Euch zuliebe aufs Spiel setzen."
 
 #. [message]: speaker=Dacyn
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:234
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:235
 msgid ""
 "So much for forest hospitality. Elf, you know full well that going around "
 "will take us days of forced march, time which we can hardly afford. We "
@@ -1472,14 +1472,14 @@ msgstr ""
 "passieren."
 
 #. [message]: speaker=Gweddry
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:238
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:239
 msgid "Vaelya, surely you can find it in your heart to grant us passage?"
 msgstr ""
 "Vaelya, hört auf Euer Herz - was ist schon dabei, uns die Passage zu "
 "gewähren?"
 
 #. [message]: speaker=Vaelya
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:242
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:243
 msgid ""
 "I wish I could, but I would spare my people the fate of undeath. I must take "
 "precautions to protect these lands."
@@ -1489,7 +1489,7 @@ msgstr ""
 "Lande zu schützen."
 
 #. [message]: speaker=Vaelya
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:246
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:247
 msgid ""
 "In fact, I confess that since hearing of the undead I have stooped so low as "
 "to hire a mercenary company..."
@@ -1498,34 +1498,34 @@ msgstr ""
 "ich so tief gesunken, einige Söldner anzuheuern..."
 
 #. [message]: speaker=Vaelya
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:250
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:251
 msgid "... Addogin, please escort these Wesnothians away to the east."
 msgstr ""
 "... Addogin, geleitet doch bitte diese Leute aus Wesnoth auf ihrem Weg nach "
 "Osten."
 
 #. [message]: speaker=Addogin
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:258
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:259
 msgid "You heard the lady! Boys, it’s time to earn our keep!"
 msgstr ""
 "Ihr habt die Dame gehört! Los, Jungs, es wird Zeit, dass wir uns unsere "
 "Penunze verdienen!"
 
 #. [unit]: type={ON_DIFFICULTY (Orcish Slayer) (Orcish Nightblade) (Orcish Nightblade)}, id=Nafga
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:269
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:270
 msgid "Nafga"
 msgstr "Nafga"
 
 #. [message]: speaker=Nafga
 #. What are your orders for me to perform, Addogin?
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:280
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:281
 msgid "And what about me?"
 msgstr "Was ist meine Aufgabe bei der Sache?"
 
 #. [message]: speaker=Addogin
 #. "you" being a single male Orcish Slayer or Orcish Nightblade
 #. later in the campaign, it's revealed that the necromancers are buying corpses, and a lot are being sold
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:286
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:287
 msgid ""
 "Into the forest with you. If it comes to bloodshed, strike at them from "
 "behind. And don’t even think of running off with any corpses before I can "
@@ -1536,12 +1536,12 @@ msgstr ""
 "die Belohnung kassieren kann!"
 
 #. [message]: speaker=Gweddry
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:305
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:306
 msgid "There must be some way to resolve this without fighting..."
 msgstr "Es muss doch möglich sein, dies ohne einen Kampf zu klären..."
 
 #. [message]: speaker=Dacyn
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:309
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:310
 msgid ""
 "Finding another path westwards would cause great delay, which would cost "
 "Wesnoth many lives. We will fight our way through the mercenaries, through "
@@ -1552,7 +1552,7 @@ msgstr ""
 "und Elfen vorbei frei kämpfen."
 
 #. [message]: speaker=Gweddry
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:314
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:315
 msgid ""
 "... hmm, mercenaries are not known for their loyalty. If we can show we are "
 "gaining ground, they may turn and run. If we can defeat their leader, the "
@@ -1564,7 +1564,7 @@ msgstr ""
 "noch besser wirken."
 
 #. [message]: speaker=Nafga
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:333
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:334
 msgid ""
 "Bloodshed, hahaha! Nafga will kill the humans and keep the bounty all for "
 "himself!"
@@ -1573,7 +1573,7 @@ msgstr ""
 "alleine kassieren!"
 
 #. [message]: speaker=Addogin
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:341
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:342
 msgid "No amount of money is worth dying for. Forget this, it’s time to bail!"
 msgstr ""
 "Kein Haufen Gold ist es wert, dafür zu sterben. Vergesst es. Zeit zu "
@@ -1581,12 +1581,12 @@ msgstr ""
 
 #. [message]: speaker=Vaelya
 #. to the remaining mercenaries, who are orcs and human outlaws
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:364
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:365
 msgid "No, we need your help! Please come back!"
 msgstr "Nein, wir brauchen Eure Hilfe! Bitte bleibt!"
 
 #. [message]: speaker=Addogin
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:368
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:369
 msgid "Sorry lady, but coin’s no good if you’re not alive to spend it."
 msgstr ""
 "Tut mir Leid, Lady, aber was nützen uns die Münzen, wenn wir sie nicht "
@@ -1594,13 +1594,13 @@ msgstr ""
 
 #. [message]: speaker=$found_unit.id
 #. the mercenaries decide it's time to retreat
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:395
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:396
 msgid "This ain’t lookin’ good. Those Wesnoth soldiers are <i>mean</i>."
 msgstr "Das sieht nich' gut aus. Diese Wesnoth-Soldaten sind <i>gemein</i>."
 
 #. [message]: speaker=$second_unit.id
 #. capturing Addogin, spoken by the unit fighting him
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:415
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:416
 msgid ""
 "Oh no you don’t! You and your band of mercenaries have caused us enough "
 "trouble! How do we know you won’t rally your men and attack us again?"
@@ -1611,7 +1611,7 @@ msgstr ""
 
 #. [message]: speaker=Gweddry
 #. capturing Addogin
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:420
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:421
 msgid ""
 "I suppose we’ll have to bring him with us, at least for a time. Tie him up "
 "so he doesn’t run away."
@@ -1620,12 +1620,12 @@ msgstr ""
 "Verschnürt ihn gut, damit er nicht davonläuft."
 
 #. [message]: speaker=Addogin
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:424
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:425
 msgid "Help! I was only doing my job!"
 msgstr "Hilfe! Ich hab' nur meinen Job gemacht!"
 
 #. [message]: speaker=narrator
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:460
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:461
 msgid ""
 "Addogin has joined your side, but will be <b><i>slowed</i></b> and "
 "<b><i>unable to attack</i></b> as long as he remains tied up."
@@ -1634,26 +1634,26 @@ msgstr ""
 "b> und <b><i>kann nicht angreifen</i></b>, solange er gefesselt ist."
 
 #. [message]: speaker=Addogin
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:464
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:465
 msgid "I’m gettin’ too old for this..."
 msgstr "Ich werde zu alt für so was..."
 
 # (last words)
 #. [message]: speaker=Nafga
 #. last breath
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:497
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:498
 msgid "No! This is the first and last time I have failed a mission!"
 msgstr "Was für’n Pech! Zum ersten und zum letzten Mal bin ich gescheitert!"
 
 #. [message]: speaker=Vaelya
 #. last breath
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:510
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:511
 msgid "I only wanted... to protect my people..."
 msgstr "Ich wollte nur ... mein Volk beschützen..."
 
 #. [message]: speaker=unit
 #. The valley of the River Weldyn, although there's also a city with the same name.
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:547
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:548
 msgid ""
 "I’ve made it through the forest and I can see the valley Weldyn open on the "
 "other side!"
@@ -1662,7 +1662,7 @@ msgstr ""
 "Weldyntal sehen!"
 
 #. [message]: speaker=Dacyn
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:551
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:552
 msgid ""
 "Well done, we have crossed this forest without major delay. Now we must see "
 "what has become of Owaec and his garrison."
@@ -1671,7 +1671,7 @@ msgstr ""
 "gebracht. Nun lasst uns sehen, was aus Owaec und seiner Einheit geworden ist."
 
 #. [message]: speaker=Addogin
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:590
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:591
 msgid ""
 "What the?! Are you seeing this? Trees aren’t supposed to move like that."
 msgstr ""
@@ -1679,7 +1679,7 @@ msgstr ""
 "bewegen."
 
 #. [message]: speaker=Vaelya
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:594
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:595
 msgid ""
 "The forest itself has come to our aid! Not in a hundred years have I "
 "witnessed such a wonder."
@@ -1688,7 +1688,7 @@ msgstr ""
 "durfte ich solch ein Wunder bezeugen."
 
 #. [message]: speaker=Dacyn
-#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:598
+#: data/campaigns/Eastern_Invasion/scenarios/04a_An_Elven_Interlude.cfg:599
 msgid ""
 "The fighting has awoken woses from the forest. Now they will surely deny us "
 "passage, and this delay will mean the end of Wesnoth..."
@@ -1949,6 +1949,25 @@ msgstr ""
 "Leiht mir doch Euer scharfes Auge für die Suche nach dem Al'soudan. Legt "
 "noch einen Almosen aus Eurem Beutel drauf, und ich werde all Eure Männer "
 "impfen und Euch den Pfad zur Festung der Untoten weisen."
+
+#: data/campaigns/Eastern_Invasion/scenarios/04b_Ill_Humors.cfg:515
+#| msgid ""
+#| "To travel east, collect 1 alswdan herb and pay Hahid al-Ali $gold_cost "
+#| "gold. <i>(challenging)</i>"
+msgid ""
+"To travel east, collect one more alswdan herb and pay Hahid al-Ali "
+"$gold_cost gold. <i>(challenging)</i>"
+msgid_plural ""
+"To travel east, collect $herbs_needed alswdan herbs and pay Hahid al-Ali "
+"$gold_cost gold. <i>(challenging)</i>"
+msgstr[0] ""
+"Sammelt 1 weiteres Al'soudan-Kraut und zahlt $gold_cost Gold an Hahid al-Ali, "
+"um nach "
+"Osten zu reisen. <i>(herausfordernd)</i>"
+msgstr[1] ""
+"Sammelt $herbs_needed Al'soudan-Kräuter und zahlt $gold_cost Gold an Hahid al-"
+"Ali, um nach "
+"Osten zu reisen. <i>(herausfordernd)</i>"
 
 #. [objective]: condition=win
 #: data/campaigns/Eastern_Invasion/scenarios/04b_Ill_Humors.cfg:544
@@ -2718,7 +2737,7 @@ msgstr "Besiegt Rilaka"
 #: data/campaigns/Eastern_Invasion/scenarios/08_Xenophobia.cfg:288
 #: data/campaigns/Eastern_Invasion/scenarios/09_Castle_in_the_Ice.cfg:451
 #: data/campaigns/Eastern_Invasion/scenarios/10_Dark_Sanctuary.cfg:724
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1469
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1461
 #: data/campaigns/Eastern_Invasion/scenarios/12_Evacuation.cfg:279
 #: data/campaigns/Eastern_Invasion/scenarios/14_The_Drowned_Plains.cfg:1303
 msgid "Death of Gweddry, Dacyn, or Owaec"
@@ -5211,7 +5230,7 @@ msgstr "Der Zombie findet einen Beutel mit 10 Goldmünzen!"
 #. [scenario]: id=11_Captured
 #: data/campaigns/Eastern_Invasion/scenarios/08_Xenophobia.cfg:664
 #: data/campaigns/Eastern_Invasion/scenarios/08_Xenophobia.cfg:672
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1684
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1676
 msgid "20 gold"
 msgstr "20 Goldmünzen"
 
@@ -5241,7 +5260,7 @@ msgstr "Der Zombie findet einen Beutel mit 20 Goldmünzen!"
 #. [scenario]: id=08_Xenophobia
 #. [scenario]: id=11_Captured
 #: data/campaigns/Eastern_Invasion/scenarios/08_Xenophobia.cfg:673
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1684
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1676
 msgid "These orcs have a pile of 20 gold pieces!"
 msgstr "Diese Orks haben einen Beutel mit 20 Goldmünzen!"
 
@@ -7451,7 +7470,7 @@ msgstr "Findet Gweddry, Dacyn und Owaec"
 #. Initially shown with 4 escapees.
 #. Later shown meaning all of the released prisoners. Some can die, just not all.
 #: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:752
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1206
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1198
 msgid "Death of the escapees"
 msgstr "Die Flüchtlinge fallen auf der Flucht"
 
@@ -7619,7 +7638,7 @@ msgstr ""
 "wert."
 
 #. [message]: speaker=unit
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:988
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:980
 msgid ""
 "The other prison cells should be to the north of that chamber. If we can get "
 "past those guards we could set everyone free."
@@ -7628,28 +7647,28 @@ msgstr ""
 "Wachen vorbei, dann könnten wir vielleicht alle befreien."
 
 #. [message]
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:997
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:989
 msgid "But there’s too many of them!"
 msgstr "Schwätzer! Das sind doch viel zu viele!"
 
 #. [message]: speaker=unit
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1001
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:993
 msgid "Hmm... I have an idea."
 msgstr "Hmm… Wartet mal. Ich hab da einen Einfall."
 
 #. [message]: id=$unit.id
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1059
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1051
 msgid "So, how do I look?"
 msgstr "Ta-ta! Und? Wie seh ich aus?"
 
 #. [message]: id=$unit.id
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1063
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1055
 msgid "I’ll try to slip past the guards. You wait here."
 msgstr "Jetzt schleich’ ich mich an denen vorbei. Wartet hier!"
 
 #. [message]: speaker=Chief Dra-Nak
 #. Gweddry, Dacyn and Owaec are being held by guards in front of Dra-Nak's throne
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1110
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1102
 msgid ""
 "You’ve been a difficult prize to capture, but well worth the cost! Human "
 "corpses may not sell as well as dwarf or drake tribute, but with this many "
@@ -7661,7 +7680,7 @@ msgstr ""
 
 #. [message]: speaker=Gweddry
 #. The nearest guards are orcs, but there are drakes guarding the edge of the room.
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1115
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1107
 msgid ""
 "Drakes, surely you can see that this orc does not have your best interests "
 "at heart? He is bleeding your numbers to fund his empire while your leader "
@@ -7672,7 +7691,7 @@ msgstr ""
 "ausbluten, während euer Anführer herumsteht und nichts dagegen tut!"
 
 #. [message]
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1119
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1111
 msgid ""
 "I follow the Ways of our Flight.\n"
 "Mortic is Aspirant.\n"
@@ -7683,7 +7702,7 @@ msgstr ""
 "Ich diene seinem Willen."
 
 #. [message]: speaker=Chief Dra-Nak
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1147
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1139
 msgid ""
 "You Wesnothians still don’t get it? These weaklings <i>need</i> me! Before I "
 "came, this place was a wasteland, with drake, dwarf, and naga fighting over "
@@ -7694,7 +7713,7 @@ msgstr ""
 "Draken, Zwerge und Nagas um Lumpen stritten und im Schnee erfroren."
 
 #. [message]: speaker=Chief Dra-Nak
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1151
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1143
 msgid ""
 "I united them all under my banner, bringing <i>peace</i> and <i>order</i> to "
 "these mountains! And once I sell you off, we will have enough money and "
@@ -7707,7 +7726,7 @@ msgstr ""
 "zu sein. Ich werde mein Volk in ein neues Goldenes Zeitalter führen!"
 
 #. [message]: speaker=Owaec
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1155
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1147
 msgid ""
 "You murder your allies and call it peace? Bah, this place will only know "
 "peace once you are dead!"
@@ -7717,7 +7736,7 @@ msgstr ""
 
 #. [message]: speaker=Chief Dra-Nak
 #. Owaec has attacked the orc
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1186
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1178
 msgid ""
 "Hah, that almost hurt! I’m gonna enjoy shipping you lot down south. Maybe "
 "this time, the necromancers will let me watch..."
@@ -7728,7 +7747,7 @@ msgstr ""
 
 #. [message]: speaker=unit
 #. speaker is the escapee wearing the orc disguise, there are around 10 guards
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1193
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1185
 msgid ""
 "Opening the cells should confuse the guards for a moment. But I better not "
 "get too close to them..."
@@ -7740,7 +7759,7 @@ msgstr ""
 #. [objective]: condition=win
 #. At least one cell is still locked. There's one with 8 Wesnothians, one with 6 Wesnothians,
 #. and one containing 4 Wesnothians plus 2 Drakes.
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1201
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1193
 msgid "Release the other prisoners"
 msgstr "Befreit die anderen Gefangenen"
 
@@ -7748,7 +7767,7 @@ msgstr "Befreit die anderen Gefangenen"
 # Das sagt jede Unit, die eine Kerkertür erreicht.
 #. [message]: speaker=unit
 #. while the speaker is still in disguise
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1278
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1270
 msgid ""
 "Here’s one of the prison cells! As soon as I open this, all hell is going to "
 "break loose."
@@ -7757,7 +7776,7 @@ msgstr ""
 "sein."
 
 #. [message]: speaker=unit
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1295
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1287
 msgid ""
 "I’m already well-equipped, but we’ll have to pay upkeep to arm and armor "
 "each prisoner I free. I hope we’ll have enough gold left over for the next "
@@ -7769,40 +7788,40 @@ msgstr ""
 
 #. [message]: speaker=unit
 #. prompt to the player
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1329
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1321
 msgid "Open the cell?"
 msgstr "Die Zellentür öffnen?"
 
 #. [option]
 #. choice when prompted "open the cell?"
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1332
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1324
 msgid "Yes! <i>(freed units will incur upkeep)</i>"
 msgstr "Ja! <i>(Befreite Einheiten kosten Unterhalt)</i>"
 
 #. [option]
 #. choice when prompted "open the cell?"
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1363
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1355
 msgid "Not yet..."
 msgstr "Noch nicht..."
 
 #. [scenario]: id=11_Captured
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1370
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1362
 msgid "Huzzah, we’re free at last!"
 msgstr "Hurra, wir sind endlich frei!"
 
 #. [scenario]: id=11_Captured
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1371
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1363
 msgid "Hooray, we’re rescued!"
 msgstr "Gerettet! Wir hatten schon alle Hoffnung fahren lassen!"
 
 #. [scenario]: id=11_Captured
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1372
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1364
 msgid "Yes! Get us out of here!"
 msgstr "Puh! Nichts wie weg!"
 
 #. [message]: speaker=Ga'all
 #. Ga'all and Verash are drakes from S10
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1377
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1369
 msgid ""
 "I am free!\n"
 "Never again shall I be prisoner!"
@@ -7812,7 +7831,7 @@ msgstr ""
 
 #. [message]: speaker=Verash
 #. Ga'all and Verash are drakes from S10, this is followed by Verash killing Ga'all
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1383
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1375
 msgid ""
 "You disobey the Aspirant.\n"
 "For your treachery,\n"
@@ -7823,46 +7842,46 @@ msgstr ""
 "ist der Tod die Strafe."
 
 #. [message]: speaker=Owaec
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1450
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1442
 msgid "The guards are distracted! Let us make our daring escape!"
 msgstr "Eine Fügung des Schicksals: Die Wachen sind abgelenkt! Jetzt oder nie!"
 
 #. [objective]: condition=win
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1455
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1447
 msgid "Move Gweddry, Dacyn, or Owaec to the south-west exit"
 msgstr "Führt Gweddry, Dacyn oder Owaec zum südwestlichen Ausgang"
 
 #. [objective]: condition=win
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1459
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1451
 msgid "Release the remaining prisoners"
 msgstr "Befreit alle Gefangenen"
 
 #. [note]
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1477
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1469
 msgid "Save as much gold as possible for the next scenario!"
 msgstr "Versucht, möglichst viel Gold für das nächste Szenario aufzuheben!"
 
 #. [message]: speaker=Chief Dra-Nak
 #. shouted to the two leaders who are positioned outside the orcs' caves, happens 2 turns after the main escape starts
 #. combined with removing shroud to reveal that those two leaders recruited last turn (and have full castles on normal or hard)
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1527
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1519
 msgid "The prisoners are escaping! Get in here and stop them!"
 msgstr "Die Gefangenen fliehen! Haltet sie auf!"
 
 #. [message]: speaker=Rakkha
 #. orc leader who was guarding against external threats sends troops into the orcs' throneroom
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1542
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1534
 msgid "Protect the Chief!"
 msgstr "Beschützt den Häuptling!"
 
 #. [message]: speaker=Varrak-Klar
 #. orc leader who was guarding against external threats sends troops into the orcs' throneroom
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1547
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1539
 msgid "Into the caves!"
 msgstr "In die Höhlen!"
 
 #. [message]: speaker=Addogin
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1557
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1549
 msgid ""
 "Guess we’re on the run again! My mercenary boys back home woulda made short "
 "work o’ these Whitefang punks... I sure am missin’ the Estmarks right about "
@@ -7873,13 +7892,13 @@ msgstr ""
 "vermisse ich die Ostmarken."
 
 #. [message]: speaker=Gweddry
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1564
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1556
 msgid "Everyone hurry, we have to get out of here!"
 msgstr "Herrschaftszeiten! Wir müssen raus aus diesem Loch!"
 
 #. [message]: speaker=Owaec
 #. 3 turns after the main escape starts
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1587
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1579
 msgid ""
 "Such carnage in this dark confined cave... how I long to once again gaze "
 "upon the rolling plains of my homeland. These lands are cold, but the "
@@ -7891,7 +7910,7 @@ msgstr ""
 
 #. [message]: speaker=Gweddry
 #. "there" being the Horse Clans' plains
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1592
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1584
 msgid ""
 "Wesnoth’s best horses and much of Weldyn’s food comes from there. I’m sure "
 "it’s well-defended, despite never having visited there myself."
@@ -7902,7 +7921,7 @@ msgstr ""
 
 #. [message]: speaker=Owaec
 #. "them" being the Horse Clans' plains
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1597
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1589
 msgid ""
 "There is naught that I can speak that would truly do them justice! You will "
 "have to see the plains yourself to appreciate their majesty."
@@ -7913,7 +7932,7 @@ msgstr ""
 
 #. [message]: speaker=Gweddry
 #. "their" being the Horse Clans' plains
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1602
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1594
 msgid "Then let us return quickly to Wesnoth to aid in their defense!"
 msgstr ""
 "Na, dann lass uns schnell heimwärts reiten und bei Wesnoths Verteidigung "
@@ -7921,56 +7940,56 @@ msgstr ""
 
 #. [message]: speaker=Chief Dra-Nak
 #. Boja is the name of the cave bear
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1617
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1609
 msgid "Hey, who are you? Boja, sic ’em!"
 msgstr "Hey, wer seid ihr? Boja, schnapp' sie dir!"
 
 #. [message]: speaker=$unit.id
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1621
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1613
 msgid "Uh oh!"
 msgstr "Oh-Oh!"
 
 #. [scenario]: id=11_Captured
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1679
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1671
 msgid "70 gold"
 msgstr "70 Gold"
 
 #. [scenario]: id=11_Captured
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1679
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1671
 msgid "You’ve pillaged 70 orcish gold pieces!"
 msgstr "Ihr habt 70 Goldmünzen von den Orks erbeutet!"
 
 #. [scenario]: id=11_Captured
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1680
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1672
 msgid "115 gold"
 msgstr "115 Gold"
 
 #. [scenario]: id=11_Captured
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1680
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1672
 msgid "You’ve pillaged 115 orcish gold pieces!"
 msgstr "Ihr habt 115 Goldmünzen von den Orks erbeutet!"
 
 #. [message]: speaker=unit
 #. goblin with a ring of invisibility
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1701
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1693
 msgid "Oooh so shiny, my precious... what a great gift from the Chief..."
 msgstr ""
 "Oooh, so glänzend, mein Schatzzz.... welch großartige Gabe des Häuptlings..."
 
 #. [message]: speaker=unit
 #. goblin with a ring of invisibility (although not enough sense to wear it when running away)
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1706
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1698
 msgid "Aaah! Who’re you?! Run away run away!"
 msgstr "Aaah! Wer seid ihr?! Lauf weg lauf weg!"
 
 #. [message]: speaker=second_unit
 #. unit who discovered the goblin with a ring of invisibility
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1713
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1705
 msgid "Hmm, looks like he dropped something."
 msgstr "Hm, er hat anscheinend etwas fallen gelassen."
 
 #. [message]: speaker=unit
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1731
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1723
 msgid ""
 "This looks like a disused mineshaft. I don’t feel any fresh air, so we "
 "shouldn’t expect to escape this way."
@@ -7982,31 +8001,31 @@ msgstr ""
 # … sagt "How do I look" falls er durch den Ausgang abhaut statt Kerker zu öffnen
 #. [message]: speaker=unit
 #. if the disguised unit runs out of the caves alone, without rescuing any other prisoners
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1753
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1745
 msgid "Phew! I made it."
 msgstr "Also, ich bin schon mal draußen."
 
 #. [message]
 #. if the disguised unit runs out of the caves alone, without rescuing any other prisoners
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1763
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1755
 msgid "Where are you going?! Come back!"
 msgstr "He! Das war dein famoser Einfall?! Komm zurück, du Feigling!"
 
 #. [message]: speaker=unit
 #. One of the main heroes gets outside, triggering the victory condition
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1781
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1773
 msgid "I’ve reached the exit! We’ll have to make a run for it!"
 msgstr "Ich habe den Ausgang gefunden! Beeilt euch und folgt mir!"
 
 #. [message]
 #. The player didn’t open all the cells before moving a hero to the exit and triggering the victory event
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1786
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1778
 msgid "Wait, you can’t leave us behind!"
 msgstr "Wartet, ihr könnt uns doch nicht hier zurücklassen!"
 
 #. [message]: speaker=Chief Dra-Nak
 #. immediate response to Boja's death
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1812
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1804
 msgid "You killed my bear, you filthy humans! You’ll pay for that!"
 msgstr ""
 "Ihr dreckigen Menschen, habt meinen Bären ermordet! Dafür werdet ihr teuer "
@@ -8015,7 +8034,7 @@ msgstr ""
 #. [message]: speaker=Chief Dra-Nak
 #. [message]: speaker=Varrak-Klar
 #. last breath event for Chief Dra-Nak
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1849
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1841
 #: data/campaigns/Eastern_Invasion/scenarios/12_Evacuation.cfg:969
 msgid ""
 "Curse you all! Why couldn’t you have just died as tribute like everyone "
@@ -8026,7 +8045,7 @@ msgstr ""
 
 #. [message]: speaker=Gweddry
 #. die event for Chief Dra-Nak
-#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1870
+#: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1862
 msgid "Look, he was carrying the key to their treasury!"
 msgstr "Sieh einer an, er hatte den Schlüssel zur Schatzkammer bei sich!"
 
@@ -10301,7 +10320,7 @@ msgstr "Drinnen"
 
 #. [unit]: id=Aeraeka, type=Arch Mage, gender=female
 #: data/campaigns/Eastern_Invasion/scenarios/15_Return_to_Wesnoth.cfg:755
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:101
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:102
 msgid "Aeraeka"
 msgstr "Aeraeka"
 
@@ -11879,13 +11898,13 @@ msgstr ""
 "Weldyn lag erneut unter blauem Himmel, in schönstem Sonnenschein."
 
 #. [event]
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:113
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:114
 msgid "Renaerawan"
 msgstr "Renaerawan"
 
 #. [message]: speaker=Renaerawan
 #. the speaker is a white mage who first appears in this epilogue
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:198
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:199
 msgid ""
 "We are gathered here today in remembrance of our dear colleague and friend, "
 "Dacyn, who fell even as he vanquished the arch-lich Mal-Ravanal."
@@ -11895,7 +11914,7 @@ msgstr ""
 "zu vernichten."
 
 #. [message]: speaker=Renaerawan
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:202
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:203
 msgid ""
 "I knew Dacyn as a complicated man: ambitious yet loyal, proud yet wise. But "
 "above all, Dacyn sought to act for the good of Wesnoth, and today we honor "
@@ -11906,17 +11925,17 @@ msgstr ""
 "im Sinn, und dafür wollen wir ihm heute die Ehre erweisen."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:208
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:209
 msgid "Today we have won a great victory, yet it comes at great cost."
 msgstr "Wir haben heute einen großen Sieg errungen, doch zu einem hohen Preis."
 
 #. [message]: speaker=Grug
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:212
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:213
 msgid "Grug sad! Magic man kind."
 msgstr "Grug traurig! Zaubermann lieb."
 
 #. [message]: speaker=Dolburras
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:216
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:217
 msgid ""
 "Ay. Too many ha’ died in this war, both my kinsmen at Knalga and yours here."
 msgstr ""
@@ -11924,7 +11943,7 @@ msgstr ""
 "Knalga, als auch eure hier."
 
 #. [message]: speaker=Gweddry
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:220
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:221
 msgid ""
 "So many months of fighting... I feel as though I am awakening from a long "
 "nightmare."
@@ -11934,7 +11953,7 @@ msgstr ""
 
 #. [message]: speaker=Owaec
 #. he's alive, this isn't a plaque on a tomb
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:225
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:226
 msgid ""
 "My duty is done; the Clans have been avenged. At last, I can rest in peace."
 msgstr ""
@@ -11942,7 +11961,7 @@ msgstr ""
 "ausruhen."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:231
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:232
 msgid ""
 "Alas, our work is not yet complete. Mal-Ravanal’s host has been broken, but "
 "in its wake, chaos and disorder prevail throughout the countryside. We will "
@@ -11956,7 +11975,7 @@ msgstr ""
 # Hinweis:
 # … sagt Gweddry falls Owaec gefallen ist - EI ist zwar die Geschichte beider Helden, doch nur Gweddry darf nicht sterben.
 #. [message]: speaker=Aeraeka
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:235
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:236
 msgid ""
 "Even now we should be sending what’s left of our armies to restore order "
 "throughout the land."
@@ -11968,7 +11987,7 @@ msgstr ""
 #. TODO for 1.19? Make clear who this is addressing, and make variations depending on whether it's to one person or two.
 #. To Owaec, Gweddry or both; but I only know that because I can see the condition and the alternative line if they're both dead.
 #. The "we" could be the royal pronoun (first person singular), but "we" as in "everyone in the Kingdom" fits too.
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:249
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:250
 msgid ""
 "It shall be so. But first, know that you have served Us, and Our Kingdom, "
 "full well. We are minded to reward you."
@@ -11980,7 +11999,7 @@ msgstr ""
 #. [message]: speaker=Konrad
 #. All three heroes are dead.
 #. The "we" could be the royal pronoun (first person singular), but "we" as in "everyone in the Kingdom" fits too.
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:259
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:260
 msgid ""
 "I had a mind to share this victory with those who made it possible, yet so "
 "many of them now lie dead. Lieutenant Gweddry, Lord Owaec, Advisor Dacyn, we "
@@ -11992,7 +12011,7 @@ msgstr ""
 
 #. [message]: speaker=Konrad
 #. the player chose to give Grug the plague staff
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:284
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:285
 msgid ""
 "Grug, a necromancer ogre is something wholly new to Us, but know that "
 "Wesnoth will never tolerate your kind. You shall surrender that accursed "
@@ -12007,12 +12026,12 @@ msgstr ""
 "verbannt. Seid dankbar für Unsere Gnade."
 
 #. [message]: speaker=Grug
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:288
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:289
 msgid "Guh... Grug say no magic yes ok."
 msgstr "Guh... Grug sagen nicht zaubern, gut ja."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:297
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:298
 msgid ""
 "Grug, Gweddry has told me of the help you and your tribe provided his men. "
 "We wish to offer you a new home in the Estmark Hills along with Our thanks."
@@ -12022,14 +12041,14 @@ msgstr ""
 "Heimat in der Ostmark anzubieten, verbunden mit unserem Dank für eure Hilfe."
 
 #. [message]: speaker=Grug
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:301
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:302
 msgid "(bowing clumsily) Grug say new home will make thanks with."
 msgstr ""
 "(verbeugt sich ungeschickt) Grug Freude. Neu Heimland nicht so kalt. Gut Ork "
 "dort totmachen können. He-he!"
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:321
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:322
 msgid ""
 "Dolburras, Owaec has told me of the help you provided his men; both your "
 "skill at arms and your tenacious spirit. We wish to offer you this finely "
@@ -12044,13 +12063,13 @@ msgstr ""
 
 #. [message]: speaker=Dolburras
 #. "Aye, I am honored. You have my sincerest thanks, your Majesty."
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:332
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:333
 msgid "Aye, I be honored. Ye have my sincerest thanks, yer Majesty."
 msgstr "Aye, welche Ehre. Nehmt meinen verbindlichsten Dank an, Eure Majestät."
 
 #. [message]: speaker=Dolburras
 #. Owaec's dead
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:340
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:341
 msgid "Aye, I be honored. I only wish he were here to see the Clans avenged."
 msgstr ""
 "Aye, welche Ehre. Ich wünschte nur, er hätte noch mit ansehen können, wie "
@@ -12058,7 +12077,7 @@ msgstr ""
 
 #. [message]: speaker=Konrad
 #. the player chose to give Addogin the plague staff
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:367
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:368
 msgid ""
 "Mercenary, <i>necromancer</i>, know that Wesnoth will never tolerate your "
 "kind. You shall surrender that accursed stave to be destroyed, you shall "
@@ -12072,7 +12091,7 @@ msgstr ""
 "Unsere Gnade."
 
 #. [message]: speaker=Addogin
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:371
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:372
 msgid ""
 "Yeah, figures. How did I let myself get caught up in all this anyways? "
 "Suppose I can always head north to those farmlands we passed by..."
@@ -12082,7 +12101,7 @@ msgstr ""
 "umsehen, an denen wir vorbeigekommen sind..."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:380
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:381
 msgid ""
 "Addogin, mercenary captain from the Estmarks. I have heard the story of how "
 "you entered Gweddry’s service against your will, but I have also heard that "
@@ -12098,7 +12117,7 @@ msgstr ""
 "Wache anbieten."
 
 #. [message]: speaker=Addogin
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:384
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:385
 msgid ""
 "Sir, uh, milord, uh, King sir, I’m honored, really am, but I just wanna go "
 "home. If it’s alright with you, this old geezer will be haulin’ himself back "
@@ -12110,7 +12129,7 @@ msgstr ""
 "fälligen Ruhe."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:389
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:390
 msgid ""
 "As you wish. Then take this chest of silver, that you may never again need "
 "raise sword for coin."
@@ -12119,7 +12138,7 @@ msgstr ""
 "Ihr nie wieder Euer Schwert für klingende Münze schwingen müsst."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:409
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:410
 msgid ""
 "Hahid al-Ali, We know of your far-off people, but great distance has caused "
 "little contact between us. May it be thus no longer. If you accept, We would "
@@ -12131,7 +12150,7 @@ msgstr ""
 "unseren beiden Reichen ernennen."
 
 #. [message]: speaker=Hahid al-Ali
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:413
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:414
 msgid ""
 "Me, ambassador to the barbarian kingdoms, what a thought! I am honored, and "
 "would be even more honored to learn that the job comes with... excellent pay "
@@ -12143,7 +12162,7 @@ msgstr ""
 "mit reichlich Gold verziert würde!"
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:431
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:432
 msgid ""
 "Sir Terraent, your service to the Crown and your unfailing optimism has been "
 "a beacon of light in these dark times. If you accept, we would appoint you "
@@ -12155,7 +12174,7 @@ msgstr ""
 "der Ostmark."
 
 #. [message]: speaker=Terraent
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:435
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:436
 msgid ""
 "It has been an honor to spread the holy Light in this kingdom, and I humbly "
 "accept your commission. May the Light shine ever-bright upon the pious."
@@ -12167,7 +12186,7 @@ msgstr ""
 #. [message]: speaker=Konrad
 #. Gaennell’s previous crimes are held against her, regardless of whether or not she has the plague staff now.
 #. Terraent is alive, "speaks well of you" meaning he's asked the King to pardon Gaennell.
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:470
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:471
 msgid ""
 "As for you, <i>necromancer</i>. We are not as like as Terraent to show mercy "
 "unto evil, but he speaks well of you, and so mercy shall be shown. Go from "
@@ -12182,7 +12201,7 @@ msgstr ""
 #. [message]: speaker=Konrad
 #. Gaennell’s previous crimes are held against her, regardless of whether or not she has the plague staff now.
 #. Terraent is dead.
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:480
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:481
 msgid ""
 "As for you, <i>necromancer</i>. We are not as like as Terraent to show mercy "
 "unto evil, but in honor of his sacrifice We will show it now. Go from here a "
@@ -12196,12 +12215,12 @@ msgstr ""
 "verboten ist."
 
 #. [message]: speaker=Gaennell
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:486
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:487
 msgid "<i>Forbidden to-</i>"
 msgstr "<i>... verboten ist...</i>"
 
 #. [message]: speaker=Gaennell
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:490
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:491
 msgid ""
 "... as an adept I’d dreamt of one day standing in this palace, though "
 "under... different circumstances. Well, better that I get to keep my head, I "
@@ -12214,7 +12233,7 @@ msgstr ""
 
 #. [message]: speaker=Konrad
 #. a unit has the plague staff, but they're not one of the loyals. This version of the line is used if Gaennell is here.
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:515
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:516
 msgid ""
 "And the same goes for you, wielder of that accursed stave. You shall "
 "surrender it to be destroyed, and leave here forbidden to practice magic. Be "
@@ -12226,7 +12245,7 @@ msgstr ""
 
 #. [message]: speaker=Konrad
 #. a unit has the plague staff, but they're not one of the loyals, and the player doesn't have Gaennell
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:524
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:525
 msgid ""
 "As for you, <i>necromancer</i>. You shall surrender that accursed stave to "
 "be destroyed, and are hereby forbidden to practice magic in any form, at "
@@ -12237,19 +12256,19 @@ msgstr ""
 "Todesstrafe aller Magie abschwören. Seid dankbar für Unsere Gnade."
 
 #. [message]: speaker=$plague_staff_wielder_id
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:530
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:531
 msgid "As you command, your Majesty."
 msgstr "Wie Ihr befehlt, Euer Majestät."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:551
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:552
 msgid ""
 "Owaec, last Prince of the Plains. You and your people have suffered much."
 msgstr ""
 "Owaec, letzter Prinz der Ebenen. Ihr und Euer Volk musstet viel erdulden."
 
 #. [message]: speaker=Owaec
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:555
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:556
 msgid ""
 "My Lord, the Clansmen gladly gave their lives for Wesnoth, and know that I "
 "would do the same without hesitation."
@@ -12258,7 +12277,7 @@ msgstr ""
 "wisst, dass ich ohne Zögern das Gleiche tun würde."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:560
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:561
 msgid ""
 "The true test is not to die for one’s King, but to live for Him... Kneel, "
 "Owaec."
@@ -12267,7 +12286,7 @@ msgstr ""
 "zu leben... Kniet nieder, Owaec."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:565
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:566
 msgid ""
 "And arise, Sir Owaec, High Lord of the Horse Clans! Your people have been "
 "shattered, but We trust none more than you to make them whole again. Ride "
@@ -12280,7 +12299,7 @@ msgstr ""
 
 #. [message]: speaker=Konrad
 #. Owaec is dead too
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:574
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:575
 msgid ""
 "But alas, what of the Clansmen? Their horses have been scattered, their "
 "Lords were broken, and now the last prince has fallen defending the walls of "
@@ -12293,7 +12312,7 @@ msgstr ""
 "Glanz zurückerlangen."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:592
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:593
 msgid ""
 "And now what of the humble Gweddry; still but a lieutenant. It seems you are "
 "long-overdue for a promotion."
@@ -12303,14 +12322,14 @@ msgstr ""
 "überfällig ist."
 
 #. [message]: speaker=Gweddry
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:596
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:597
 msgid "Sire, I but did my duty."
 msgstr ""
 "Aber mein König! Ich habe nur getan, was Ehre mir gebot und meine Pflicht "
 "erfüllt!"
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:601
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:602
 msgid ""
 "Quite. Now do not interrupt while I am doing mine... Kneel, Gweddry, "
 "lieutenant."
@@ -12319,7 +12338,7 @@ msgstr ""
 "nieder, Leutnant Gweddry."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:606
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:607
 msgid ""
 "And arise, Gweddry, Earl of Estmark! The land for which you shed your blood "
 "shall be put under your hand to be made green again. May you ever prosper."
@@ -12328,7 +12347,7 @@ msgstr ""
 "Verteidigung euer Blut geflossen ist, soll unter eurer Obhut wieder erblühen."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:614
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:615
 msgid ""
 "And what of Gweddry... He had survived long, sacrificed much, only to meet "
 "his end here at the last. I wish he could have lived to see the peace he has "
@@ -12340,7 +12359,7 @@ msgstr ""
 "uns gebracht hat."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:626
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:627
 msgid ""
 "Wesnoth is bowed, but thanks to the efforts of many heroes we stand yet "
 "unbroken. And now, at long last, the time has come to rebuild."
@@ -12349,7 +12368,7 @@ msgstr ""
 "nicht besiegt. Und nun beginnt die Zeit des Wiederaufbaus."
 
 #. [message]: speaker=Konrad
-#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:631
+#: data/campaigns/Eastern_Invasion/scenarios/18_Epilogue.cfg:632
 msgid ""
 "To each of you, take as Our first command to you your own wish! Go from "
 "here; secure our borders. Show all that the might of Wesnoth will endure!"
@@ -14361,15 +14380,15 @@ msgstr "<i>DUNKELHEIT VERSCHLINGT DIE SEELE.</i>"
 #. [item_dialog_musttake]
 #. Button label for 'take an item'
 #: data/campaigns/Eastern_Invasion/utils/items.cfg:40
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1116
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1272
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1117
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1273
 msgid "Take"
 msgstr "Nehmen"
 
 #. [item_dialog]: description={ITEM_DESC}
 #. Button label for 'leave an item'
 #: data/campaigns/Eastern_Invasion/utils/items.cfg:42
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1117
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1118
 msgid "Leave"
 msgstr "Ablehnen"
 
@@ -14469,15 +14488,15 @@ msgstr ""
 msgid "Drop Shield of the Sentinel"
 msgstr "Schild des Wachpostens ablegen"
 
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:578
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:579
 msgid "yetiburger"
 msgstr "Yeti-Burger"
 
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:579
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:580
 msgid "Yetiburger"
 msgstr "Yeti-Burger"
 
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:580
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:581
 msgid ""
 "Eating this funny tasting meat <i><b>doubles your hitpoints</b></i> and "
 "grants <i><b>immunity to cold</b></i>."
@@ -14485,15 +14504,15 @@ msgstr ""
 "Wenn Ihr dieses seltsam riechende Fleisch verzehrt, <i><b>verdoppeln sich "
 "Eure HP</b></i>, und Ihr erhaltet <i><b>Immunität gegen Kälte</b></i>."
 
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:606
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:607
 msgid "ant ambrosia"
 msgstr "Ameisen-Ambrosia"
 
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:607
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:608
 msgid "Ant Ambrosia"
 msgstr "Ameisen-Ambrosia"
 
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:608
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:609
 msgid ""
 "This goopy honey-like substance makes you feel very sleepy... perhaps eating "
 "too much would be unwise.\n"
@@ -14508,16 +14527,16 @@ msgstr ""
 "span> Bewegung, <span color='#00FF00'>+10</span> HP</b></i>."
 
 #. [effect]: type=arcane
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:640
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:655
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:641
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:656
 msgid "baneblade"
 msgstr "Verfluchte Klinge"
 
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:641
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:642
 msgid "Baneblade"
 msgstr "Verfluchte Klinge"
 
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:642
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:643
 msgid ""
 "This incorporeal sword resembles those wielded by undead wraiths. Any mortal "
 "brave enough to wield it becomes <i><b>chaotic</b></i> and lashes out at "
@@ -14531,19 +14550,19 @@ msgstr ""
 "<i><b>6x4 arkaner</b></i> Schaden, <i><b>Lebensentzug</b></i>, "
 "<i><b>Kampfrausch</b></i>. Wird immer zur Verteidigung verwendet."
 
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:692
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:693
 msgid "Drop Baneblade"
 msgstr "Verfluchte Klinge ablegen"
 
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:706
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:707
 msgid "barkskin"
 msgstr "Rindenhaut"
 
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:707
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:708
 msgid "Potion of Barkskin"
 msgstr "Trank der Rindenhaut"
 
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:708
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:709
 msgid ""
 "This potion bubbles as though over an open flame, yet is cool to the touch. "
 "Its drinker gains the <i><b>steadfast</b></i> ability and can <i><b>heal 2 "
@@ -14553,15 +14572,15 @@ msgstr ""
 "Wer ihn trinkt, wird <i><b>unerschütterlich</b></i> und <i><b>heilt 2 HP pro "
 "Runde</b></i>, so wie ein <i>vitaler</i> Zwerg."
 
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:738
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:739
 msgid "ring"
 msgstr "Ring"
 
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:739
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:740
 msgid "Ring of Invisibility"
 msgstr "Ring der Unsichtbarkeit"
 
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:740
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:741
 msgid ""
 "This plain gold ring looks unremarkable, but its wearer gains "
 "<i><b>skirmisher</b></i> and <i><b>nightstalk</b></i>, becoming invisible in "
@@ -14571,19 +14590,19 @@ msgstr ""
 "<i><b>Plänkler</b></i>- und <i><b>Schemen</b></i>-Fähigkeiten, die ihn im "
 "Dunkeln unsichtbar werden lassen. "
 
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:764
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:765
 msgid "Drop Ring of Invisibility"
 msgstr "Ring der Unsichtbarkeit ablegen"
 
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:778
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:779
 msgid "staff"
 msgstr "Stab"
 
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:794
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:795
 msgid "Plague Staff"
 msgstr "Peststab"
 
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:795
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:796
 msgid ""
 "Looted from a dead necromancer, the wielder of this dark staff becomes "
 "<i><b>chaotic</b></i>, and can <i><b>recruit and recall</b></i> Walking "
@@ -14597,7 +14616,7 @@ msgstr ""
 
 #. [message]: speaker=Owaec
 #. said by Owaec, when the player tries to give them a necromancer's staff
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:806
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:807
 msgid "Do not insult me! No clansman will ever stoop to such black magic."
 msgstr ""
 "Beleidigt mich nicht! Kein Mann der Stämme würde jemals so tief sinken, "
@@ -14605,7 +14624,7 @@ msgstr ""
 
 #. [message]: speaker=Gweddry
 #. said by Gweddry, when the player tries to give them a necromancer's staff
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:814
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:815
 msgid ""
 "I already have an army of human soldiers — living soldiers. Let someone else "
 "use this staff."
@@ -14615,7 +14634,7 @@ msgstr ""
 
 #. [message]: speaker=Dacyn
 #. said by Dacyn, when the player tries to give them a necromancer's staff
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:822
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:823
 msgid ""
 "Tempting! Most tempting... but I fear it would be unwise for me to wield "
 "such a thing. That privilege passes onto another."
@@ -14625,7 +14644,7 @@ msgstr ""
 
 #. [message]: speaker=Hahid al-Ali
 #. said by Hahid al-Ali, a Dune Herbalist, when the player tries to give them a necromancer's staff
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:830
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:831
 msgid ""
 "Ha! Good joke! I’m not about to mess around with any of your foul northerner "
 "magic; necromancy was the cause of all this trouble in the first place."
@@ -14637,7 +14656,7 @@ msgstr ""
 
 #. [message]: speaker=Terraent
 #. said by Terraent, a Paladin, when the player tries to give them a necromancer's staff
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:838
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:839
 msgid ""
 "I serve the light, not this staff of foul darkness! We should cast away this "
 "thing and be done with it."
@@ -14647,7 +14666,7 @@ msgstr ""
 
 #. [message]: speaker=Konrad
 #. said by King Konrad, when the player tries to give them a necromancer's staff
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:846
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:847
 msgid ""
 "...what foul thing is this? Remove it from my presence; necromancy shall not "
 "take root in Wesnoth, not under my watch."
@@ -14657,7 +14676,7 @@ msgstr ""
 
 #. [message]: speaker=unit
 #. said by a White Mage, Mage of Light, or Paladin, when the player tries to give them a necromancer's staff
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:857
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:858
 msgid ""
 "No. I serve that which is good and light, and will not wield such a dark "
 "magical artifact."
@@ -14667,7 +14686,7 @@ msgstr ""
 
 #. [message]: speaker=unit
 #. said by a dunefolk, when the player tries to give them a necromancer's staff
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:868
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:869
 msgid ""
 "Fighting your northerners’ foul magic is bad enough. Don’t expect me to "
 "wield that — civilized cultures don’t mess around with magic."
@@ -14679,7 +14698,7 @@ msgstr ""
 
 #. [message]: speaker=unit
 #. said by one of the player's units, when the player tries to give them a necromancer's staff
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:875
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:876
 msgid ""
 "I will not wield such a dark magical artifact, though I shall not begrudge "
 "its use by my companions."
@@ -14688,11 +14707,11 @@ msgstr ""
 "werde meine Kameraden nicht daran hindern, es zu benutzen."
 
 #. [effect]: type=impact
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:888
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:889
 msgid "plague staff"
 msgstr "Peststab"
 
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:967
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:968
 msgid "Drop Plague Staff"
 msgstr "Peststab ablegen"
 
@@ -14702,7 +14721,7 @@ msgstr "Peststab ablegen"
 #. randomly getting a falcon, spider, wolf or sand scorpion corpse. Here “crown” means “top of head”, or “top of cephalothorax”.
 #. Dacyn says this the first time a corpse is recruited, and this event could happen in almost any scenario from S07b onwards.
 #. Even before picking up the amulet, he’s showing a level of interest that might get a student expelled from the Academy on Alduin
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1012
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1013
 msgid ""
 "Fascinating. The necromantic magic concentrates in the subject’s crown, "
 "replacing its bestial soul. Unnatural, yet effective."
@@ -14712,20 +14731,20 @@ msgstr ""
 
 #. [message]: speaker=Owaec
 #. First time a corpse is recruited by the wielder of the plague staff.
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1017
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1018
 msgid "A disgusting abomination! I lament living in such times..."
 msgstr ""
 "Eine abstoßende Scheußlichkeit! Ich bedauere, in solchen Zeiten zu leben..."
 
 #. [object]
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1075
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1076
 msgid "Gwza-Alswdan"
 msgstr "Gousa-Al'soudan"
 
 #. [item_dialog]: description={ITEM_DESC}
 #. [item_dialog_musttake]
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1113
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1269
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1114
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1270
 msgid ""
 "<span size='small'><i>  (Elixirs only last for 1 scenario.)</i></span>\n"
 "<span size='small'><i>  Picking up an item consumes your moves and attack.</"
@@ -14737,11 +14756,11 @@ msgstr ""
 "Bewegungspunkte und Angriffe.</i></span>\n"
 "<b></b>"
 
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1142
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1143
 msgid "Elixir of Water Breathing"
 msgstr "Elixier der Wasseratmung"
 
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1143
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1144
 msgid ""
 "This shimmering blue vial grants its drinker normal movement and defense in "
 "swamp and shallow water."
@@ -14750,17 +14769,17 @@ msgstr ""
 "in Sümpfen und flachem Wasser normal zu bewegen und zu verteidigen."
 
 #. [floating_text]
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1163
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1164
 msgid "<span color='#00FFFF' size='x-small'>water breathing</span>"
 msgstr "<span color='#00FFFF' size='x-small'>Wasseratmung</span>"
 
 #. [trait]: id=TRAIT_waterbreathing
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1175
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1176
 msgid "waterbreathing"
 msgstr "Wasseratmung"
 
 #. [trait]: id=TRAIT_waterbreathing
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1176
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1177
 msgid ""
 "An elixir of waterbreathing has given this unit normal movement and defense "
 "in swamp and shallow water."
@@ -14768,11 +14787,11 @@ msgstr ""
 "Ein Elixier der Wasseratmung hat dieser Einheit normale Bewegungs-und "
 "Verteidigungsfähigkeiten in Sümpfen und flachem Wasser verliehen."
 
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1209
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1210
 msgid "Elixir of Elements"
 msgstr "Elixier der Elemente"
 
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1210
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1211
 msgid ""
 "This bubbling yellow vial grants immunity to both fire and cold. It also "
 "makes you sweat profusely."
@@ -14781,17 +14800,17 @@ msgstr ""
 "auch Kälte. Davon abgesehen, lässt es Euch mächtig schwitzen."
 
 #. [floating_text]
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1230
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1231
 msgid "<span color='#E8B923' size='x-small'>elemental resist</span>"
 msgstr "<span color='#E8B923' size='x-small'>Elementar-Resistenz</span>"
 
 #. [trait]: id=TRAIT_elements
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1242
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1243
 msgid "elements"
 msgstr "Elementar"
 
 #. [trait]: id=TRAIT_elements
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1243
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1244
 msgid ""
 "An elixir of elements has given this unit immunity to both fire and cold."
 msgstr ""
@@ -14799,12 +14818,12 @@ msgstr ""
 "verliehen."
 
 #. [item_dialog_musttake]
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1266
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1267
 msgid "Elixir of Haste"
 msgstr "Elixier der Geschwindigkeit"
 
 #. [item_dialog_musttake]
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1268
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1269
 msgid ""
 "This saccharine green liquid grants +1 movement and +10% defense on all "
 "terrain. You may have difficulty standing still."
@@ -14814,17 +14833,17 @@ msgstr ""
 "stillzuhalten."
 
 #. [floating_text]
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1291
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1292
 msgid "<span color='#0BDA51' size='x-small'>haste</span>"
 msgstr "<span color='#0BDA51' size='x-small'>Geschwindigkeit</span>"
 
 #. [trait]: id=TRAIT_haste
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1303
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1304
 msgid "haste"
 msgstr "Geschwindigkeit"
 
 #. [trait]: id=TRAIT_haste
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1304
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1305
 msgid ""
 "An elixir of haste has given this unit +1 movement and +10% defense on all "
 "terrain."
@@ -14832,11 +14851,11 @@ msgstr ""
 "Ein Elixier der Geschwindigkeit hat dieser Einheit +1 Bewegungspunkt und "
 "+10% Verteidigung auf allen Geländearten verliehen."
 
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1342
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1343
 msgid "Elixir of Fury"
 msgstr "Elixier der Raserei"
 
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1343
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1344
 msgid ""
 "The red liquid in this vial sloshes violently, as though trying to escape. "
 "Drinking it grants <b><i>unlimited melee attacks</i></b> and the "
@@ -14847,17 +14866,17 @@ msgstr ""
 "Nahkampfangriffe</i></b> und die <b><i>Kampfrausch</i></b>-Fähigkeit."
 
 #. [floating_text]
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1363
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1364
 msgid "<span color='#FF0000' size='x-small'>berserker fury</span>"
 msgstr "<span color='#FF0000' size='x-small'>Kampfrausch-Raserei</span>"
 
 #. [trait]: id=TRAIT_fury
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1375
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1376
 msgid "fury"
 msgstr "Raserei"
 
 #. [trait]: id=TRAIT_fury
-#: data/campaigns/Eastern_Invasion/utils/items.cfg:1376
+#: data/campaigns/Eastern_Invasion/utils/items.cfg:1377
 msgid ""
 "An elixir of fury has given this unit <b><i>unlimited melee attacks</i></b> "
 "and the <b><i>berserk</i></b> melee special."
@@ -15047,13 +15066,6 @@ msgstr ""
 #~ "gold. <i>(challenging)</i>"
 #~ msgstr ""
 #~ "Sammelt 2 Al'soudan-Kräuter und zahlt $gold_cost Gold an Hahid al-Ali, um "
-#~ "nach Osten zu reisen. <i>(herausfordernd)</i>"
-
-#~ msgid ""
-#~ "To travel east, collect 1 alswdan herb and pay Hahid al-Ali $gold_cost "
-#~ "gold. <i>(challenging)</i>"
-#~ msgstr ""
-#~ "Sammelt 1 Al'soudan-Kraut und zahlt $gold_cost Gold an Hahid al-Ali, um "
 #~ "nach Osten zu reisen. <i>(herausfordernd)</i>"
 
 #, fuzzy
